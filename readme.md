@@ -1,4 +1,4 @@
-# 🎯 NLP Text Processing Pipeline  
+# 🎯 NLP: Text Pre-processing Pipeline  
 **Version:** 15‑July‑2026  
 **Author:** M. Ghazel  
 
